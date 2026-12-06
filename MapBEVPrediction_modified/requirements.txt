@@ -82,7 +82,7 @@ matplotlib==3.5.2
 matplotlib-inline==0.1.6
 mccabe==0.7.0
 mdurl==0.1.2
-mistune==3.0.1
+mistune==3.3.4
 mmdet==2.14.0
 mmsegmentation==0.14.1
 mypy-extensions==1.0.0
