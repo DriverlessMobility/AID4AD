@@ -174,7 +174,7 @@ tifffile==2023.7.10
 timm==0.9.7
 tinycss2==1.2.1
 tomli==2.0.1
-tornado==6.3.3
+tornado==6.6.1
 tqdm==4.66.1
 traitlets==5.10.0
 trimesh==2.35.39
