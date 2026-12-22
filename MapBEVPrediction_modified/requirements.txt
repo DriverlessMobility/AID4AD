@@ -1,7 +1,7 @@
 absl-py==2.0.0
 addict==2.4.0
 adjustText==0.8
-anyio==4.0.0
+anyio==4.14.2
 argcomplete==3.1.2
 argon2-cffi==23.1.0
 argon2-cffi-bindings==21.2.0
