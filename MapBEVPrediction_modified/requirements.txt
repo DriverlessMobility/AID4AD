@@ -187,7 +187,7 @@ wcwidth==0.2.6
 webcolors==1.13
 webencodings==0.5.1
 websocket-client==1.6.3
-Werkzeug==2.3.7
+Werkzeug==3.1.9
 widgetsnbextension==4.0.9
 yapf==0.40.1
 zipp==3.17.0
