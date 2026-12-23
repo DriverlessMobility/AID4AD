@@ -120,7 +120,7 @@ plyfile==1.0.1
 prettytable==3.9.0
 prometheus-client==0.17.1
 prompt-toolkit==3.0.39
-protobuf==4.24.3
+protobuf==5.29.6
 psutil==5.9.5
 ptyprocess==0.7.0
 pure-eval==0.2.2
