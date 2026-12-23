@@ -190,4 +190,4 @@ websocket-client==1.6.3
 Werkzeug==2.3.7
 widgetsnbextension==4.0.9
 yapf==0.40.1
-zipp==3.17.0
+zipp==3.19.1
