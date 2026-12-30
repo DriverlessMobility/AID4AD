@@ -175,7 +175,7 @@ timm==0.9.7
 tinycss2==1.2.1
 tomli==2.0.1
 tornado==6.3.3
-tqdm==4.66.1
+tqdm==4.66.3
 traitlets==5.10.0
 trimesh==2.35.39
 typing_extensions==4.8.0
